@@ -28,7 +28,7 @@
 
     "config": {
         "kristal": {
-            "growStronger": false
+			"growStronger": true
             // End of config
         }
     }
